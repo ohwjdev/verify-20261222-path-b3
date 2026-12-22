@@ -15,3 +15,15 @@ P0007,,sources/piece-02/score.mei,staff-layout,,,P0006
 P0007,S0001,sources/piece-02/score.mei,staff-layout,,,
 P0008,,sources/piece-02/score.mei,staff-naming,,,P0007
 P0008,S0001,sources/piece-02/score.mei,staff-naming,,,
+P0009,,sources/piece-02/score.mei,repeats-section-1-1,,,P0006
+P0009,S0001,sources/piece-02/score.mei,repeats-section-1-1,,,
+P0010,,sources/piece-02/score.mei,repeats-section-1-2,,,P0006
+P0010,S0001,sources/piece-02/score.mei,repeats-section-1-2,,,
+P0011,,sources/piece-02/score.mei,scoredef-section-1-1,,,P0008
+P0011,S0001,sources/piece-02/score.mei,scoredef-section-1-1,,,
+P0012,,sources/piece-02/score.mei,scoredef-section-1-2,,,P0011
+P0012,S0001,sources/piece-02/score.mei,scoredef-section-1-2,,,
+T0001,,sources/piece-02/score.mei,segment-section-1-1,,,P0009 P0011
+T0001,S0001,sources/piece-02/score.mei,segment-section-1-1,,,
+T0002,,sources/piece-02/score.mei,segment-section-1-2,,,P0010 P0012
+T0002,S0001,sources/piece-02/score.mei,segment-section-1-2,,,
