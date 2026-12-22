@@ -65,6 +65,14 @@
                <p>Correct the staff layout (P0007)</p>
             </changeDesc>
          </change>
+         <change n="5" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0009)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -129,7 +137,7 @@
                         <layer xml:id="measure-1-layer-1" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-2" n="1" facs="#zone-1-2">
+                  <measure xml:id="measure-2" n="1" left="rptstart" facs="#zone-1-2">
                      <staff xml:id="measure-2-staff-1" n="1">
                         <layer xml:id="measure-2-layer-1" n="1"/>
                      </staff>
@@ -205,20 +213,25 @@
                         <layer xml:id="measure-16-layer-1" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-17" n="16" facs="#zone-2-6">
-                     <staff xml:id="measure-17-staff-1" n="1">
-                        <layer xml:id="measure-17-layer-1" n="1"/>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-18" n="17" facs="#zone-2-7">
-                     <staff xml:id="measure-18-staff-1" n="1">
-                        <layer xml:id="measure-18-layer-1" n="1"/>
-                     </staff>
-                  </measure>
+                  <ending xml:id="section-1-1-ending-1" n="1" label="1.">
+                     <measure xml:id="measure-17" n="16" right="rptend" facs="#zone-2-6">
+                        <staff xml:id="measure-17-staff-1" n="1">
+                           <layer xml:id="measure-17-layer-1" n="1"/>
+                        </staff>
+                     </measure>
+                  </ending>
+                  <ending xml:id="section-1-1-ending-2" n="2" label="2.">
+                     <measure xml:id="measure-18" n="17" facs="#zone-2-7">
+                        <staff xml:id="measure-18-staff-1" n="1">
+                           <layer xml:id="measure-18-layer-1" n="1"/>
+                        </staff>
+                     </measure>
+                  </ending>
                   <measure xml:id="measure-19" n="18" facs="#zone-2-8">
                      <staff xml:id="measure-19-staff-1" n="1">
                         <layer xml:id="measure-19-layer-1" n="1"/>
                      </staff>
+                     <repeatMark xml:id="repeatMark-19-1" func="fine" staff="1" tstamp="5" place="above">Fine</repeatMark>
                   </measure>
                </section>
                <section xml:id="section-1-2" n="2">
