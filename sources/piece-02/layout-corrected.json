@@ -5,6 +5,287 @@
 		"version": "2.0-2025-03-09"
 	},
 	"detected": "2026-12-22",
+	"instruments": [
+		{
+			"id": "i1",
+			"name": "Flöte",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				}
+			],
+			"staves": [
+				{
+					"id": "i1-2",
+					"parts": [
+						0
+					]
+				},
+				{
+					"id": "i1-3",
+					"parts": [
+						1
+					]
+				}
+			]
+		},
+		{
+			"id": "i2",
+			"name": "Oboe",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i2-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i3",
+			"name": "Klarinette",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				}
+			],
+			"staves": [
+				{
+					"id": "i3-2",
+					"parts": [
+						0
+					]
+				},
+				{
+					"id": "i3-3",
+					"parts": [
+						1
+					]
+				}
+			]
+		},
+		{
+			"id": "i4",
+			"name": "Fagott",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i4-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i5",
+			"name": "Horn in F",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				},
+				{
+					"name": "III"
+				},
+				{
+					"name": "IV"
+				}
+			],
+			"staves": [
+				{
+					"id": "i5-2",
+					"parts": [
+						0,
+						1
+					]
+				},
+				{
+					"id": "i5-3",
+					"parts": [
+						2,
+						3
+					]
+				}
+			]
+		},
+		{
+			"id": "i6",
+			"name": "Trompete in F",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				},
+				{
+					"name": "III"
+				},
+				{
+					"name": "IV"
+				}
+			],
+			"staves": [
+				{
+					"id": "i6-2",
+					"parts": [
+						0,
+						1
+					]
+				},
+				{
+					"id": "i6-3",
+					"parts": [
+						2,
+						3
+					]
+				}
+			]
+		},
+		{
+			"id": "i7",
+			"name": "Bassposaune und Tuba",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i7-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i8",
+			"name": "Pauken",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i8-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i9",
+			"name": "Kleine Trommel",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i9-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i10",
+			"name": "Harfe",
+			"abbr": "",
+			"grand": true,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i10-1",
+					"parts": []
+				},
+				{
+					"id": "i10-2",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i11",
+			"name": "Violine",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				}
+			],
+			"staves": [
+				{
+					"id": "i11-2",
+					"parts": [
+						0
+					]
+				},
+				{
+					"id": "i11-3",
+					"parts": [
+						1
+					]
+				}
+			]
+		},
+		{
+			"id": "i12",
+			"name": "Viola",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i12-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i13",
+			"name": "Violoncello",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i13-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i14",
+			"name": "Kontrabass",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i14-1",
+					"parts": []
+				}
+			]
+		}
+	],
+	"groups": [],
+	"instrumentsFixed": true,
 	"pages": [
 		{
 			"image": "../img/03.jpg",
@@ -81,121 +362,141 @@
 					"ulx": 91,
 					"uly": 202,
 					"lrx": 2372,
-					"lry": 285
+					"lry": 285,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 94,
 					"uly": 365,
 					"lrx": 2376,
-					"lry": 438
+					"lry": 438,
+					"staff": "i1-3"
 				},
 				{
 					"ulx": 89,
 					"uly": 510,
 					"lrx": 2365,
-					"lry": 586
+					"lry": 586,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 93,
 					"uly": 656,
 					"lrx": 2368,
-					"lry": 722
+					"lry": 722,
+					"staff": "i3-2"
 				},
 				{
 					"ulx": 91,
 					"uly": 785,
 					"lrx": 2373,
-					"lry": 871
+					"lry": 871,
+					"staff": "i3-3"
 				},
 				{
 					"ulx": 97,
 					"uly": 938,
 					"lrx": 2370,
-					"lry": 1026
+					"lry": 1026,
+					"staff": "i4-1"
 				},
 				{
 					"ulx": 87,
 					"uly": 1112,
 					"lrx": 2373,
-					"lry": 1185
+					"lry": 1185,
+					"staff": "i5-2"
 				},
 				{
 					"ulx": 91,
 					"uly": 1255,
 					"lrx": 2368,
-					"lry": 1330
+					"lry": 1330,
+					"staff": "i5-3"
 				},
 				{
 					"ulx": 93,
 					"uly": 1407,
 					"lrx": 2364,
-					"lry": 1479
+					"lry": 1479,
+					"staff": "i6-2"
 				},
 				{
 					"ulx": 95,
 					"uly": 1547,
 					"lrx": 2362,
-					"lry": 1632
+					"lry": 1632,
+					"staff": "i6-3"
 				},
 				{
 					"ulx": 100,
 					"uly": 1706,
 					"lrx": 2365,
-					"lry": 1790
+					"lry": 1790,
+					"staff": "i7-1"
 				},
 				{
 					"ulx": 120,
 					"uly": 1856,
 					"lrx": 2387,
-					"lry": 1931
+					"lry": 1931,
+					"staff": "i8-1"
 				},
 				{
 					"ulx": 105,
 					"uly": 2001,
 					"lrx": 2355,
-					"lry": 2085
+					"lry": 2085,
+					"staff": "i9-1"
 				},
 				{
 					"ulx": 108,
 					"uly": 2175,
 					"lrx": 2356,
-					"lry": 2244
+					"lry": 2244,
+					"staff": "i10-1"
 				},
 				{
 					"ulx": 99,
 					"uly": 2303,
 					"lrx": 2366,
-					"lry": 2383
+					"lry": 2383,
+					"staff": "i10-2"
 				},
 				{
 					"ulx": 101,
 					"uly": 2508,
 					"lrx": 2362,
-					"lry": 2593
+					"lry": 2593,
+					"staff": "i11-2"
 				},
 				{
 					"ulx": 119,
 					"uly": 2655,
 					"lrx": 2393,
-					"lry": 2737
+					"lry": 2737,
+					"staff": "i11-3"
 				},
 				{
 					"ulx": 114,
 					"uly": 2817,
 					"lrx": 2369,
-					"lry": 2916
+					"lry": 2916,
+					"staff": "i12-1"
 				},
 				{
 					"ulx": 117,
 					"uly": 2979,
 					"lrx": 2374,
-					"lry": 3060
+					"lry": 3060,
+					"staff": "i13-1"
 				},
 				{
 					"ulx": 114,
 					"uly": 3129,
 					"lrx": 2388,
-					"lry": 3213
+					"lry": 3213,
+					"staff": "i14-1"
 				}
 			],
 			"grandstaves": [
@@ -288,121 +589,141 @@
 					"ulx": 110,
 					"uly": 203,
 					"lrx": 2389,
-					"lry": 299
+					"lry": 299,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 116,
 					"uly": 365,
 					"lrx": 2390,
-					"lry": 449
+					"lry": 449,
+					"staff": "i1-3"
 				},
 				{
 					"ulx": 116,
 					"uly": 519,
 					"lrx": 2389,
-					"lry": 593
+					"lry": 593,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 105,
 					"uly": 664,
 					"lrx": 2377,
-					"lry": 733
+					"lry": 733,
+					"staff": "i3-2"
 				},
 				{
 					"ulx": 106,
 					"uly": 796,
 					"lrx": 2373,
-					"lry": 884
+					"lry": 884,
+					"staff": "i3-3"
 				},
 				{
 					"ulx": 98,
 					"uly": 968,
 					"lrx": 2375,
-					"lry": 1049
+					"lry": 1049,
+					"staff": "i4-1"
 				},
 				{
 					"ulx": 102,
 					"uly": 1131,
 					"lrx": 2376,
-					"lry": 1202
+					"lry": 1202,
+					"staff": "i5-2"
 				},
 				{
 					"ulx": 96,
 					"uly": 1261,
 					"lrx": 2300,
-					"lry": 1361
+					"lry": 1361,
+					"staff": "i5-3"
 				},
 				{
 					"ulx": 103,
 					"uly": 1438,
 					"lrx": 2366,
-					"lry": 1512
+					"lry": 1512,
+					"staff": "i6-2"
 				},
 				{
 					"ulx": 97,
 					"uly": 1574,
 					"lrx": 2363,
-					"lry": 1652
+					"lry": 1652,
+					"staff": "i6-3"
 				},
 				{
 					"ulx": 96,
 					"uly": 1732,
 					"lrx": 2355,
-					"lry": 1808
+					"lry": 1808,
+					"staff": "i7-1"
 				},
 				{
 					"ulx": 99,
 					"uly": 1877,
 					"lrx": 2370,
-					"lry": 1943
+					"lry": 1943,
+					"staff": "i8-1"
 				},
 				{
 					"ulx": 143,
 					"uly": 2010,
 					"lrx": 2380,
-					"lry": 2081
+					"lry": 2081,
+					"staff": "i9-1"
 				},
 				{
 					"ulx": 141,
 					"uly": 2170,
 					"lrx": 2383,
-					"lry": 2249
+					"lry": 2249,
+					"staff": "i10-1"
 				},
 				{
 					"ulx": 94,
 					"uly": 2315,
 					"lrx": 2368,
-					"lry": 2403
+					"lry": 2403,
+					"staff": "i10-2"
 				},
 				{
 					"ulx": 104,
 					"uly": 2528,
 					"lrx": 2379,
-					"lry": 2599
+					"lry": 2599,
+					"staff": "i11-2"
 				},
 				{
 					"ulx": 109,
 					"uly": 2665,
 					"lrx": 2376,
-					"lry": 2735
+					"lry": 2735,
+					"staff": "i11-3"
 				},
 				{
 					"ulx": 103,
 					"uly": 2827,
 					"lrx": 2366,
-					"lry": 2915
+					"lry": 2915,
+					"staff": "i12-1"
 				},
 				{
 					"ulx": 103,
 					"uly": 2997,
 					"lrx": 2373,
-					"lry": 3069
+					"lry": 3069,
+					"staff": "i13-1"
 				},
 				{
 					"ulx": 97,
 					"uly": 3134,
 					"lrx": 2376,
-					"lry": 3204
+					"lry": 3204,
+					"staff": "i14-1"
 				}
 			],
 			"grandstaves": [
@@ -495,121 +816,141 @@
 					"ulx": 89,
 					"uly": 184,
 					"lrx": 2359,
-					"lry": 259
+					"lry": 259,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 93,
 					"uly": 339,
 					"lrx": 2354,
-					"lry": 406
+					"lry": 406,
+					"staff": "i1-3"
 				},
 				{
 					"ulx": 89,
 					"uly": 494,
 					"lrx": 2358,
-					"lry": 580
+					"lry": 580,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 96,
 					"uly": 653,
 					"lrx": 2353,
-					"lry": 732
+					"lry": 732,
+					"staff": "i3-2"
 				},
 				{
 					"ulx": 92,
 					"uly": 798,
 					"lrx": 2352,
-					"lry": 880
+					"lry": 880,
+					"staff": "i3-3"
 				},
 				{
 					"ulx": 92,
 					"uly": 958,
 					"lrx": 2350,
-					"lry": 1030
+					"lry": 1030,
+					"staff": "i4-1"
 				},
 				{
 					"ulx": 89,
 					"uly": 1107,
 					"lrx": 2353,
-					"lry": 1175
+					"lry": 1175,
+					"staff": "i5-2"
 				},
 				{
 					"ulx": 90,
 					"uly": 1252,
 					"lrx": 2350,
-					"lry": 1335
+					"lry": 1335,
+					"staff": "i5-3"
 				},
 				{
 					"ulx": 90,
 					"uly": 1421,
 					"lrx": 2341,
-					"lry": 1491
+					"lry": 1491,
+					"staff": "i6-2"
 				},
 				{
 					"ulx": 91,
 					"uly": 1555,
 					"lrx": 2344,
-					"lry": 1625
+					"lry": 1625,
+					"staff": "i6-3"
 				},
 				{
 					"ulx": 96,
 					"uly": 1711,
 					"lrx": 2343,
-					"lry": 1779
+					"lry": 1779,
+					"staff": "i7-1"
 				},
 				{
 					"ulx": 111,
 					"uly": 1856,
 					"lrx": 2366,
-					"lry": 1923
+					"lry": 1923,
+					"staff": "i8-1"
 				},
 				{
 					"ulx": 93,
 					"uly": 1988,
 					"lrx": 2354,
-					"lry": 2058
+					"lry": 2058,
+					"staff": "i9-1"
 				},
 				{
 					"ulx": 91,
 					"uly": 2161,
 					"lrx": 2355,
-					"lry": 2233
+					"lry": 2233,
+					"staff": "i10-1"
 				},
 				{
 					"ulx": 96,
 					"uly": 2315,
 					"lrx": 2366,
-					"lry": 2392
+					"lry": 2392,
+					"staff": "i10-2"
 				},
 				{
 					"ulx": 103,
 					"uly": 2537,
 					"lrx": 2358,
-					"lry": 2604
+					"lry": 2604,
+					"staff": "i11-2"
 				},
 				{
 					"ulx": 104,
 					"uly": 2667,
 					"lrx": 2368,
-					"lry": 2735
+					"lry": 2735,
+					"staff": "i11-3"
 				},
 				{
 					"ulx": 104,
 					"uly": 2834,
 					"lrx": 2361,
-					"lry": 2906
+					"lry": 2906,
+					"staff": "i12-1"
 				},
 				{
 					"ulx": 106,
 					"uly": 2998,
 					"lrx": 2364,
-					"lry": 3067
+					"lry": 3067,
+					"staff": "i13-1"
 				},
 				{
 					"ulx": 98,
 					"uly": 3135,
 					"lrx": 2369,
-					"lry": 3202
+					"lry": 3202,
+					"staff": "i14-1"
 				}
 			],
 			"grandstaves": [
